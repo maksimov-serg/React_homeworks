@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to bottom, #d8eaf3, #f3c6d2);
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #a9c7c9;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.pageTitle {
+  font-size: 48px;
+  font-weight: bold;
+  color: #0048ff;
+  margin-bottom: 30px;
+}
+
+.text {
+  font-size: 22px;
+  color: #0048ff;
+  margin: 10px 0;
+}
+
+.seats {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.seat {
+  padding: 10px 20px;
+  font-weight: bold;
+  border: 2px solid #333;
+  background: #d4d4d4;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.seatSelected {
+  background: #8bc49c;
+}
+
+.selectedInfo {
+  margin-top: 25px;
+  font-size: 24px;
+  color: #0048ff;
+}
+button {
+  background-color: #0048ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #4675ec;
+}
