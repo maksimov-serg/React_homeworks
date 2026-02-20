@@ -5,60 +5,119 @@ body {
 }
 
 .container {
-  max-width: 900px;
+  max-width: 920px;
   margin: 40px auto;
   padding: 40px;
   background-color: #a9c7c9;
   border-radius: 6px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
 }
 
-.pageTitle {
-  font-size: 48px;
-  font-weight: bold;
+.card {
+  margin-top: 18px;
+}
+
+.title {
+  font-size: 56px;
+  font-weight: 800;
   color: #0048ff;
-  margin-bottom: 30px;
+  margin: 0 0 22px;
 }
 
-.text {
+.subtitle {
+  font-size: 26px;
+  color: #0048ff;
+  margin: 0 0 14px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0px;
+}
+
+.label {
+  width: 110px;
   font-size: 22px;
   color: #0048ff;
-  margin: 10px 0;
+  font-weight: 700;
+}
+
+.select {
+  font-size: 18px;
+  padding: 10px 12px;
+  margin-left: 35px;
+  border-radius: 10px;
+  border: 2px solid rgba(0, 0, 0, 0.35);
+  background: #ffffff;
+  outline: none;
+}
+
+.muted {
+  color: #0b3aa6;
+  font-size: 18px;
+  opacity: 0.85;
 }
 
 .seats {
-  margin-top: 30px;
   display: flex;
-  gap: 20px;
   flex-wrap: wrap;
+  gap: 16px;
 }
 
 .seat {
   padding: 10px 20px;
-  font-weight: bold;
-  border: 2px solid #333;
-  background: #d4d4d4;
+  font-weight: 800;
+  border: 2px solid #2e2e2e;
+  background: #cfcfcf;
   border-radius: 6px;
   cursor: pointer;
 }
 
-.seatSelected {
+.seatChosen {
   background: #8bc49c;
 }
 
-.selectedInfo {
-  margin-top: 25px;
+.seatTaken {
+  background: #8d8d8d;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.info {
+  margin-top: 18px;
   font-size: 24px;
   color: #0048ff;
+  font-weight: 700;
 }
-button {
-  background-color: #0048ff;
-  color: #ffffff;
-  border: none;
-  border-radius: 4px;
-  padding: 5px 10px;
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn,
+.btnPrimary {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 2px solid rgba(0, 0, 0, 0.35);
+  font-weight: 800;
   cursor: pointer;
 }
-button:hover {
-  background-color: #4675ec;
+
+.btn {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.btnPrimary {
+  background: #0048ff;
+  color: white;
+  border-color: #0048ff;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
